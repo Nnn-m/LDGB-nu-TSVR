@@ -1,4 +1,4 @@
-# LDGB-ν-TSVR
+# CMGB-ν-TSVR
 
 Selected code excerpts and algorithm overview for granular-ball-based ν-twin support vector regression and its application to PM2.5 concentration forecasting.
 
